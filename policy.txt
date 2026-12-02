@@ -4,3 +4,5 @@ Policy Type: Health Insurance
 Policy Duration: 1 Year
 Coverage Amount: 1000000
 Policy Status: Active
+
+new claim 
